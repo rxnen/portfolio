@@ -14,7 +14,7 @@ function App() {
   useEffect(() => {
     typed.current = new Typed(el.current, {
       strings: [
-        "Incoming Uni Student",
+        "Uni Student",
         "Developer",
         "Tech Enthusiast",
         "Volunteer",
@@ -117,7 +117,7 @@ function App() {
             <div className="about-me-info">
               <p>
               I enjoy programming web, software, and mobile applications to solve genuine problems (and occasionally just for fun).<br /><br />
-              I'm also an incoming Informatics student at the University of Washington, a tennis player, an avid rock and metal listener, and love volunteer work.<br /><br />
+              I'm also an Informatics student at the University of Washington, a tennis player, an avid rock and metal listener, and love volunteer work.<br /><br />
               I've been programming since 7th grade, have interned with the Philadelphia Phillies R&D department, developed an award-winning app, and am currently interested in coding for positive-impact businesses and organizations.<br /><br />
               </p>
             </div>
@@ -141,7 +141,7 @@ function App() {
               <h2 className="project-name">Open Parcel</h2>
               <p className="project-tools"><span className="project-tools-list">React · Python · GeoPandas · ArcGIS</span><span className="project-date">June 2026 - Present</span></p>
               <p className="project-description">Building an open-source civic tech platform that aggregates public land parcel, zoning, and environmental data with strategies used by successful tiny house villages to help communities identify land for affordable housing projects.</p>
-              <span className="project-button project-button-disabled">Coming Soon</span>
+              <a href="https://tvs-village-catalyst-demo.web.app/" target="_blank" rel="noreferrer" className="project-button">View Project</a>
             </div>
             <img src={"/assets/open-parcel.png"} alt="Open Parcel Logo" className="project-image image-top" />
           </div>

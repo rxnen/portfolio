@@ -522,12 +522,6 @@ html {
   background-color: #00C6FF;
 }
 
-.project-showcase .project-button-disabled,
-.project-showcase .project-button-disabled:hover {
-  background-color: #5A5A5A;
-  cursor: default;
-}
-
 .project-list {
   display: flex;
   flex-direction: column;
