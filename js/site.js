@@ -187,7 +187,7 @@
     if (live) return;
     live = p; p.classList.add('on');
     popup.style.setProperty('--c', p.style.getPropertyValue('--c'));
-    popup.classList.toggle('dark', p.matches(':nth-child(2), :nth-child(3)'));   // the black and gunmetal pedals
+    popup.classList.toggle('dark', p.matches(':nth-child(2), :nth-child(3), :nth-child(5)'));   // the black and gunmetal pedals
     $('#popup-name').textContent = $('h4', p).textContent;
     slotIn.append($('.detail', p));
     popup.showModal(); slotIn.scrollTop = 0;

@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" href="img/favicon.png?v=3">
 <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Raise v= here and on the scripts below whenever those files change, so browsers drop their saved copies. -->
-<link rel="stylesheet" href="css/style.css?v=28">
+<link rel="stylesheet" href="css/style.css?v=32">
 <script>document.documentElement.classList.add('js','clean')</script>
 </head>
 <body>
@@ -106,7 +106,7 @@
           <tbody>
           <tr><td>7th grade</td><th scope="row">First line of code</th><td>Opening night</td></tr>
           <tr><td>2022</td><th scope="row"><a href="https://pitcher.ronenjain.com" target="_blank" rel="noreferrer">Pitcher Predictor</a></th><td>pitcher.ronenjain.com</td></tr>
-          <tr><td>2022</td><th scope="row">Philadelphia Phillies</th><td>R&amp;D internship</td></tr>
+          <tr><td>2022</td><th scope="row"><a href="#pedal-phillies">Philadelphia Phillies</a></th><td>R&amp;D internship</td></tr>
           <tr><td>2022</td><th scope="row"><a href="https://vinyl.ronenjain.com" target="_blank" rel="noreferrer">Record Player <br>Visualizer</a></th><td>vinyl.ronenjain.com</td></tr>
           <tr><td>2023</td><th scope="row"><a href="https://sheets.ronenjain.com" target="_blank" rel="noreferrer">Sheet2Feed</a></th><td>sheets.ronenjain.com</td></tr>
           <tr><td>2023</td><th scope="row"><a href="https://headlines.ronenjain.com" target="_blank" rel="noreferrer">Headline or Headlie</a></th><td>headlines.ronenjain.com</td></tr>
@@ -127,6 +127,47 @@
       <h2 class="dist-l">Projects</h2>
     </div>
     <div class="board">
+      <article class="pedal full" id="pedal-open-parcel" style="--c:#7fd38f">
+        <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="Open Parcel: React, Python, GeoPandas, ArcGIS, Cursor. Open project">
+          <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i><i style="--a:100deg"></i></span>
+          <span class="led"></span>
+          <svg class="art" viewBox="0 0 120 80"><path d="M10 10h100v60H10zM45 10v60M45 32h65M78 32v38M10 48h35M78 52h32"/><path class="f" d="M52 62V50l9-8 9 8v12z"/></svg>
+          <span class="name">Open Parcel</span>
+          <span class="skills">React&nbsp;· Python&nbsp;· GeoPandas&nbsp;· ArcGIS&nbsp;· Cursor</span>
+          <span class="switch"></span>
+        </button></h3>
+        <div class="detail">
+          <img src="img/open-parcel.webp" alt="Open Parcel Project logo over an illustrated parcel map" width="900" height="360" loading="lazy">
+          <h4>Open Parcel</h4>
+          <p class="meta">June 2026 – Present<br>React&nbsp;· Python&nbsp;· GeoPandas&nbsp;· ArcGIS&nbsp;· Cursor</p>
+          <p><strong>Problem:</strong> Communities have the motivation and will to create tiny house villages for their homeless neighbors. But finding vacant land for them is extremely tedious, because it means cross-referencing many data sources with mismatched schemas.</p>
+          <p>Working with Bay Area affordable housing developers, I'm building an open-source civic tech platform that helps communities find land for affordable housing projects. It combines public land parcel, zoning, and environmental data with strategies used by successful tiny house villages.</p>
+          <p><strong>Process:</strong> We went one by one through the filters our affordable housing partners had used to find land for villages that are now successful, and looked for datasets that could automate each one. Then we tested the prototype both ways: it had to rule out parcels that obviously wouldn't work, and still recommend vacant land that had already been identified.</p>
+          <p><strong>Results:</strong> We combined 13 data sources in different formats, covering over 200,000 parcels, and narrowed them down to 600 potential parcels across 4 Bay Area cities.</p>
+          <a class="btn" href="https://tvs-village-catalyst-demo.web.app/" target="_blank" rel="noreferrer">View project<span class="vh">: Open Parcel</span></a>
+        </div>
+      </article>
+      <article class="pedal full" id="pedal-grievers" style="--c:#f3a6c4">
+        <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="Grievers and Friends: React, JavaScript, Python, AWS. Open project">
+          <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i></span>
+          <span class="led"></span>
+          <svg class="art" viewBox="0 0 120 80"><path d="M5 28q13.75 -22 27.5 0t27.5 0 27.5 0 27.5 0"/><path d="M5 40q13.75 -22 27.5 0t27.5 0 27.5 0 27.5 0"/><path d="M5 52q13.75 -22 27.5 0t27.5 0 27.5 0 27.5 0"/></svg>
+          <span class="name">Grievers and Friends</span>
+          <span class="skills">React&nbsp;· JavaScript&nbsp;· Python&nbsp;· AWS</span>
+          <span class="switch"></span>
+        </button></h3>
+        <div class="detail">
+          <img src="img/grievers.webp" alt="Grievers and Friends logo" width="398" height="226" loading="lazy">
+          <h4>Grievers and Friends</h4>
+          <p class="meta">Aug. 2024 – Present<br>React&nbsp;· JavaScript&nbsp;· Python&nbsp;· AWS</p>
+          <p><strong>Goal:</strong> Give families something with more personal meaning after a loss than generic grief gifts like candles. We also want to create a space where grief can be talked about more openly, while comforting those going through it.</p>
+          <p>Collaborating closely with the founder, UX designer, and artist, I'm the only engineer behind an e-commerce platform dedicated to providing emotional support to families grieving the loss of a child.</p>
+          <p><strong>Designing for grief:</strong> Knowing who our audience would be, I made the design and wording of the customization and purchasing process as gentle and kind as possible.</p>
+          <p><strong>Results:</strong> Over 100 orders fulfilled since launch.</p>
+          <p><strong>Currently:</strong> Building an AI-powered book manager to generate custom pet illustrations and automate new book design.</p>
+          <a class="btn" href="https://www.grieversandfriends.com/" target="_blank" rel="noreferrer">View project<span class="vh">: Grievers and Friends</span></a>
+        </div>
+      </article>
       <article class="pedal full" id="pedal-product-space" style="--c:#c9a2f5">
         <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="Product Space @ UW: Product planning, Documentation. Open project">
           <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i><i style="--a:100deg"></i></span>
@@ -145,41 +186,6 @@
           <p><strong>Next:</strong> Starting a project with a Seattle tech company in January 2027.</p>
         </div>
       </article>
-      <article class="pedal full" id="pedal-open-parcel" style="--c:#7fd38f">
-        <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="Open Parcel: React, Python, GeoPandas, ArcGIS, Cursor. Open project">
-          <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i><i style="--a:100deg"></i></span>
-          <span class="led"></span>
-          <svg class="art" viewBox="0 0 120 80"><path d="M10 10h100v60H10zM45 10v60M45 32h65M78 32v38M10 48h35M78 52h32"/><path class="f" d="M52 62V50l9-8 9 8v12z"/></svg>
-          <span class="name">Open Parcel</span>
-          <span class="skills">React&nbsp;· Python&nbsp;· GeoPandas&nbsp;· ArcGIS&nbsp;· Cursor</span>
-          <span class="switch"></span>
-        </button></h3>
-        <div class="detail">
-          <img src="img/open-parcel.webp" alt="Open Parcel Project logo over an illustrated parcel map" width="900" height="360" loading="lazy">
-          <h4>Open Parcel</h4>
-          <p class="meta">June 2026 – Present<br>React&nbsp;· Python&nbsp;· GeoPandas&nbsp;· ArcGIS&nbsp;· Cursor</p>
-          <p>Working with Bay Area affordable housing developers, I'm building an open-source civic tech platform that helps communities find land for affordable housing projects. It combines public land parcel, zoning, and environmental data with strategies used by successful tiny house villages.</p>
-          <a class="btn" href="https://tvs-village-catalyst-demo.web.app/" target="_blank" rel="noreferrer">View project<span class="vh">: Open Parcel</span></a>
-        </div>
-      </article>
-      <article class="pedal full" id="pedal-grievers" style="--c:#f3a6c4">
-        <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="Grievers and Friends: React, JavaScript, Python, AWS. Open project">
-          <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i></span>
-          <span class="led"></span>
-          <svg class="art" viewBox="0 0 120 80"><path d="M5 28q13.75 -22 27.5 0t27.5 0 27.5 0 27.5 0"/><path d="M5 40q13.75 -22 27.5 0t27.5 0 27.5 0 27.5 0"/><path d="M5 52q13.75 -22 27.5 0t27.5 0 27.5 0 27.5 0"/></svg>
-          <span class="name">Grievers and Friends</span>
-          <span class="skills">React&nbsp;· JavaScript&nbsp;· Python&nbsp;· AWS</span>
-          <span class="switch"></span>
-        </button></h3>
-        <div class="detail">
-          <img src="img/grievers.webp" alt="Grievers and Friends logo" width="398" height="226" loading="lazy">
-          <h4>Grievers and Friends</h4>
-          <p class="meta">Aug. 2024 – Present<br>React&nbsp;· JavaScript&nbsp;· Python&nbsp;· AWS</p>
-          <p>Collaborating closely with the founder, UX designer, and artist, I serve as the lead (and solo) developer for an e-commerce platform dedicated to providing emotional support to families grieving the loss of a child.</p>
-          <p><strong>Currently:</strong> Building an AI-powered book manager to generate custom pet illustrations and automate new book design.</p>
-          <a class="btn" href="https://www.grieversandfriends.com/" target="_blank" rel="noreferrer">View project<span class="vh">: Grievers and Friends</span></a>
-        </div>
-      </article>
       <article class="pedal full" id="pedal-eldersafe" style="--c:#86c5ff">
         <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="ElderSafe: React Native, Expo, JavaScript, CSS. Open project">
           <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i></span>
@@ -193,8 +199,29 @@
           <img src="img/eldersafe.webp" alt="ElderSafe app screens listing bathroom safety products" width="800" height="566" loading="lazy">
           <h4>ElderSafe</h4>
           <p class="meta">Aug. 2023 – Feb. 2024<br>React&nbsp;Native&nbsp;· Expo&nbsp;· JavaScript&nbsp;· CSS</p>
-          <p>Developed ElderSafe, a mobile app that allows seniors to improve the safety of their homes through room evaluations and personalized product suggestions.</p>
+          <p><strong>Problem:</strong> The U.S. population is aging, and more seniors want to keep living independently, but their homes are often full of hazards and fall risks. Safety advice is scattered across online checklists that aren't tailored to a person's needs and physical abilities. The main alternative is an expensive occupational therapist, who often comes only after a fall.</p>
+          <p><strong>Goal:</strong> Create a proactive solution that identifies the most important hazards in a senior's home and suggests products to fix them, based on that senior's physical abilities.</p>
+          <p>I developed ElderSafe, a mobile app that does this through room evaluations and personalized product suggestions.</p>
+          <p><strong>Designing for accessibility:</strong> The app had to work for both seniors and their caretakers, including people who are less tech-savvy, so I built it around very clear buttons and navigation instructions.</p>
+          <p><strong>Results:</strong> Winner of the Contra Costa Youth Shark Tank 2024 competition, and featured in the San Francisco Chronicle and Diablo Magazine.</p>
           <a class="btn" href="https://eldersafe.ronenjain.com" target="_blank" rel="noreferrer">View project<span class="vh">: ElderSafe</span></a>
+        </div>
+      </article>
+      <article class="pedal full" id="pedal-phillies" style="--c:#f4cd62">
+        <h3><button class="box" type="button" aria-haspopup="dialog" aria-label="Philadelphia Phillies: Python, Pandas, MySQL, React. Open project">
+          <span class="knobs"><i style="--a:-60deg"></i><i style="--a:35deg"></i><i style="--a:100deg"></i></span>
+          <span class="led"></span>
+          <svg class="art" viewBox="0 0 120 80"><circle cx="60" cy="40" r="34"/><path d="M81 13Q63 40 81 67M70.7 23.8h9M68.3 31.9h9M67.5 40.0h9M68.3 48.1h9M70.7 56.2h9M39 13Q57 40 39 67M49.3 23.8h-9M51.7 31.9h-9M52.5 40.0h-9M51.7 48.1h-9M49.3 56.2h-9"/></svg>
+          <span class="name">Philadelphia Phillies</span>
+          <span class="skills">Python&nbsp;· Pandas&nbsp;· MySQL&nbsp;· React</span>
+          <span class="switch"></span>
+        </button></h3>
+        <div class="detail">
+          <img src="img/phillies.webp" alt="Philadelphia Phillies logo" width="900" height="803" loading="lazy">
+          <h4>Philadelphia Phillies</h4>
+          <p class="meta">June 2022 – Aug. 2022<br>Software Engineering Intern<br>Python&nbsp;· Pandas&nbsp;· MySQL&nbsp;· React&nbsp;· Leaflet&nbsp;· Google&nbsp;Cloud</p>
+          <p>Interned with the Research and Development department, where I scraped and cleaned college player data from sources including FanGraphs to build a scouting system.</p>
+          <p>I also built a REST API and an interactive map of prospects, so scouts could view data by region.</p>
         </div>
       </article>
     </div>
@@ -230,9 +257,9 @@
   <button class="breakdown" type="button" role="switch" aria-checked="false">Breakdown mode<span class="track" aria-hidden="true"><i></i></span></button>
 </div>
 
-<script src="js/logo-outline.js?v=28" defer></script>
-<script src="js/pit.js?v=28" defer></script>
-<script src="js/stage.js?v=28" defer></script>
-<script src="js/site.js?v=28" defer></script>
+<script src="js/logo-outline.js?v=32" defer></script>
+<script src="js/pit.js?v=32" defer></script>
+<script src="js/stage.js?v=32" defer></script>
+<script src="js/site.js?v=32" defer></script>
 </body>
 </html>
