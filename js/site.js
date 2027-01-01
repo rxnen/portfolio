@@ -76,6 +76,17 @@
   }
   toggle.addEventListener('click', () => setMode(!target));
 
+  // ---- "What's this?" opens in place. Escape or a click elsewhere closes it, but the switch below leaves it open.
+  const why = $('.why'), whyToggle = $('.why-toggle');
+  const openWhy = on => { why.classList.toggle('open', on); whyToggle.setAttribute('aria-expanded', on); };
+  whyToggle.addEventListener('click', () => openWhy(!why.classList.contains('open')));
+  addEventListener('click', e => { if (!e.target.closest('.corner')) openWhy(false); });
+  addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || !why.classList.contains('open')) return;
+    if (why.contains(document.activeElement)) whyToggle.focus();
+    openWhy(false);
+  });
+
   // ---- Strings between sections: a flat line when Breakdown mode is off, a clipped wave when it's on.
   const lines = $$('.string').map(el => ({ el, path: $('path', el), on: false }));
   const seen = new IntersectionObserver(es => { es.forEach(e => lines.find(l => l.el === e.target).on = e.isIntersecting); wake(); });

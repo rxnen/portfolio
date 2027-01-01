@@ -284,11 +284,27 @@ html:has(.popup[open]){overflow:hidden}
 .links a{display:inline-block;padding:6px 0}
 /* the crowd at the foot of the page */
 .crowd{width:100%;height:clamp(240px,44vh,420px);touch-action:pan-y}
-footer{padding-block:28px 100px}
+footer{padding-block:28px 152px}
 footer p+p{font-size:.9rem;margin-top:.3rem}
 
-/* Breakdown mode switch, always in the corner */
-.dock{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(12px,2vw,24px);z-index:9;display:flex;align-items:center;padding:6px 14px 6px 20px;background:var(--black);color:var(--bone);border-radius:14px;box-shadow:0 0 0 1px #fff3;font-weight:600;font-size:.95rem}
+/* Always in the corner: "What's this?" with the Breakdown mode switch under it */
+.corner{position:fixed;right:clamp(12px,2vw,28px);bottom:clamp(12px,2vw,24px);z-index:9;display:flex;flex-direction:column;align-items:flex-end;gap:8px;pointer-events:none}
+.corner>*{pointer-events:auto}
+.why{width:116px;background:var(--black);color:var(--bone);border-radius:14px;box-shadow:0 0 0 1px #fff3;overflow:hidden;transition:width .25s ease-out}
+.why.open{width:min(360px,calc(100vw - 24px))}
+.why-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:32px;padding:0 12px;font-weight:400;font-size:.8125rem;white-space:nowrap}
+.why-toggle svg{flex:none;width:11px;height:11px;transition:rotate .25s ease-out}
+.why-toggle path{fill:none;stroke:currentColor;stroke-width:2.5}
+.why.open .why-toggle{min-height:40px;padding-inline:16px}
+.why.open .why-toggle svg{width:14px;height:14px}
+.why.open .why-toggle svg{rotate:45deg}
+.why-toggle:focus-visible{outline-color:var(--bone);outline-offset:-4px}
+.why-body{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .25s ease-out,visibility .25s}
+.why.open .why-body{grid-template-rows:1fr;visibility:visible}
+.why-text{min-height:0;overflow:hidden auto;overscroll-behavior:contain;max-height:calc(100dvh - 220px);width:min(360px,calc(100vw - 24px));padding-inline:16px}
+.why-text h2{margin:6px 0 10px;font:850 1.6rem/1.05 var(--display);font-stretch:96%;letter-spacing:-.015em;color:inherit;filter:none}
+.why-text p{margin:0 0 16px;font-size:1rem;line-height:1.5}
+.dock{display:flex;align-items:center;padding:6px 14px 6px 20px;background:var(--black);color:var(--bone);border-radius:14px;box-shadow:0 0 0 1px #fff3;font-weight:600;font-size:.95rem}
 .dock button{min-height:44px}
 .breakdown{display:flex;align-items:center;gap:12px}
 .track{width:54px;height:30px;border-radius:15px;background:#3a3c40;padding:3px;transition:background .15s}
@@ -345,6 +361,6 @@ footer p+p{font-size:.9rem;margin-top:.3rem}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .popup[open]{animation:none}
-  .box,.knobs i,.track,.track i,.worn,.side,.new{transition:none}
+  .box,.knobs i,.track,.track i,.why,.why-body,.why-toggle svg,.worn,.side,.new{transition:none}
 }
-@media print{.dock,.bar,#logo,.logo-slot,.crowd,.string,.edge{display:none}}
+@media print{.corner,.bar,#logo,.logo-slot,.crowd,.string,.edge{display:none}}

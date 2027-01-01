@@ -42,7 +42,7 @@
 <link rel="apple-touch-icon" href="img/favicon.png?v=3">
 <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Raise v= here and on the scripts below whenever those files change, so browsers drop their saved copies. -->
-<link rel="stylesheet" href="css/style.css?v=32">
+<link rel="stylesheet" href="css/style.css?v=35">
 <script>document.documentElement.classList.add('js','clean')</script>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y25FGSV4P1"></script>
@@ -289,13 +289,26 @@ gtag('config', 'G-Y25FGSV4P1');
   <div class="popup-body"></div>
 </dialog>
 
-<div class="dock">
-  <button class="breakdown" type="button" role="switch" aria-checked="false">Breakdown mode<span class="track" aria-hidden="true"><i></i></span></button>
+<div class="corner">
+  <div class="why">
+    <button class="why-toggle" type="button" aria-expanded="false" aria-controls="why-body">What's this?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></button>
+    <div class="why-body" id="why-body" role="region" aria-labelledby="why-name">
+      <div class="why-text">
+        <h2 id="why-name">What's breakdown mode?</h2>
+        <p>In metal music, the breakdown is the heaviest part of the song. It's where deep guitar riffs take over and everyone in the mosh pits start slamming into each other.</p>
+        <p>Some of my favorite metal bands started in their garages at 15 and didn't have a clue where their music would take them. They weren't in it for the money or the followers, just for the love of the game.</p>
+        <p>Coding has always been the same for me. In seventh grade, it was my outlet for creativity, my way of bringing all the crazy ideas stuck in my head to life. Now, it's how I solve problems for people, but I still love it for the same reasons.</p>
+      </div>
+    </div>
+  </div>
+  <div class="dock">
+    <button class="breakdown" type="button" role="switch" aria-checked="false">Breakdown mode<span class="track" aria-hidden="true"><i></i></span></button>
+  </div>
 </div>
 
-<script src="js/logo-outline.js?v=32" defer></script>
-<script src="js/pit.js?v=32" defer></script>
-<script src="js/stage.js?v=32" defer></script>
-<script src="js/site.js?v=32" defer></script>
+<script src="js/logo-outline.js?v=35" defer></script>
+<script src="js/pit.js?v=35" defer></script>
+<script src="js/stage.js?v=35" defer></script>
+<script src="js/site.js?v=35" defer></script>
 </body>
 </html>
