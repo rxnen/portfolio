@@ -31,7 +31,16 @@
         ]
       },
       {
-        "source": "/img/@(tee|ink|plate|scratches|worn|cracks)*.webp",
+        "source": "/img/!(share.jpg|ronen-photo.webp|favicon.png)",
+        "headers": [
+          {
+            "key": "X-Robots-Tag",
+            "value": "noindex"
+          }
+        ]
+      },
+      {
+        "source": "/img/live/**",
         "headers": [
           {
             "key": "X-Robots-Tag",
